@@ -23,7 +23,3 @@ persistence leads to success
   <a href="https://fedoraproject.org"><img src="https://img.shields.io/badge/Fedora-51A2DA?style=flat-square&amp;logo=fedora&amp;logoColor=white" alt="Fedora"></a>
 </p>
 
-## Contributions
-
-<img alt="Red snake contribution game in light mode" src="https://raw.githubusercontent.com/Micheanl/Micheanl/output/berry-snake-light.svg#gh-light-mode-only">
-<img alt="Red snake contribution game in dark mode" src="https://raw.githubusercontent.com/Micheanl/Micheanl/output/berry-snake-dark.svg#gh-dark-mode-only">
