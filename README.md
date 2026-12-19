@@ -7,7 +7,6 @@ that have been honed through extensive practice.
 I will not underestimate my own worth;
 persistence leads to success
 
-Teacher, I don't know if you still remember me now. I want you to know that I miss you so much, I feel so sad and wronged...
 
 <p align="center">
   <a href="https://kotlinlang.org"><img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&amp;logo=kotlin&amp;logoColor=white" alt="Kotlin"></a>
