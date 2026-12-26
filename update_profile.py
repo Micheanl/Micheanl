@@ -250,26 +250,26 @@ def build_svg(stats, mode="dark"):
         bg = "#0c0c0d"
         border = "#222226"
         head = "#ffffff"
-        key = "#c6c6cc"
+        key = "#a6a6b0"
         val = "#ffffff"
-        dot_c = "#3c3c42"
-        sep = "#54545c"
+        dot_c = "#3a3a42"
+        sep = "#52525b"
         add_c = "#ffffff"
-        del_c = "#787882"
+        del_c = "#71717a"
     else:
         bg = "#fafafa"
-        border = "#e0e0e4"
-        head = "#0a0a0c"
-        key = "#46464e"
-        val = "#0a0a0c"
-        dot_c = "#c4c4cc"
-        sep = "#9a9aa4"
-        add_c = "#0a0a0c"
-        del_c = "#787882"
+        border = "#e2e2e6"
+        head = "#09090b"
+        key = "#52525b"
+        val = "#09090b"
+        dot_c = "#c8c8d0"
+        sep = "#9ca3af"
+        add_c = "#09090b"
+        del_c = "#71717a"
 
-    w_svg = 700
-    h_svg = 530
-    pad_x = 44
+    w_svg = 668
+    h_svg = 544
+    pad_x = 48
     line_w = 68
 
     def esc(s):
@@ -313,25 +313,31 @@ def build_svg(stats, mode="dark"):
 
     svg = [
         '<?xml version="1.0" encoding="utf-8"?>',
-        f'<svg xmlns="http://www.w3.org/2000/svg" width="{w_svg}" height="{h_svg}" viewBox="0 0 {w_svg} {h_svg}">',
+        f'<svg xmlns="http://www.w3.org/2000/svg" width="{w_svg}px" height="{h_svg}px" viewBox="0 0 {w_svg} {h_svg}">',
         "<style>",
-        "  .mono { font-family: 'Source Code Pro', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; font-size: 15px; white-space: pre; }",
-        f"  .head {{ fill: {head}; font-weight: 700; }}",
-        f"  .key {{ fill: {key}; font-weight: 600; }}",
+        "  @font-face {",
+        "    src: local('Consolas'), local('Consolas Bold');",
+        "    font-family: 'ConsolasFallback';",
+        "    font-display: swap;",
+        "    -webkit-size-adjust: 109%;",
+        "    size-adjust: 109%;",
+        "  }",
+        "  text, tspan { white-space: pre; }",
+        "  .mono { font-family: 'Source Code Pro', 'SFMono-Regular', 'ConsolasFallback', Consolas, 'Liberation Mono', 'DejaVu Sans Mono', Menlo, monospace; font-size: 14px; font-weight: 400; font-variant-ligatures: none; font-feature-settings: 'liga' 0, 'calt' 0; }",
+        f"  .head {{ fill: {head}; }}",
+        f"  .key {{ fill: {key}; }}",
         f"  .val {{ fill: {val}; }}",
         f"  .dot {{ fill: {dot_c}; }}",
         f"  .sep {{ fill: {sep}; }}",
-        f"  .add {{ fill: {add_c}; font-weight: 600; }}",
+        f"  .add {{ fill: {add_c}; }}",
         f"  .del {{ fill: {del_c}; }}",
         "</style>",
         f'<rect width="{w_svg}" height="{h_svg}" rx="15" fill="{bg}"/>',
         f'<rect x="0.75" y="0.75" width="{w_svg - 1.5}" height="{h_svg - 1.5}" rx="14.5" fill="none" stroke="{border}" stroke-width="1.2"/>',
-        '<text class="mono" xml:space="preserve">',
     ]
 
-    idy = 19.8
-    total_h = (len(info_items) - 1) * idy
-    iy0 = (h_svg - total_h) * 0.5 + 4.5
+    idy = 20
+    iy0 = 46
 
     for idx, item in enumerate(info_items):
         y = iy0 + idx * idy
@@ -340,27 +346,29 @@ def build_svg(stats, mode="dark"):
             title = item[1]
             dashes = "-" * max(2, line_w - len(title) - 1)
             svg.append(
-                f'<tspan x="{pad_x}" y="{y:.1f}"><tspan class="head">{esc(title)}</tspan> <tspan class="sep">{dashes}</tspan></tspan>'
+                f'<text x="{pad_x}" y="{y}" class="mono" xml:space="preserve"><tspan class="head">{esc(title)}</tspan><tspan class="sep"> {dashes}</tspan></text>'
             )
         elif kind == "section":
             title = item[1]
             dashes = "-" * max(2, line_w - len(title) - 3)
             svg.append(
-                f'<tspan x="{pad_x}" y="{y:.1f}"><tspan class="sep">- </tspan><tspan class="head">{esc(title)}</tspan> <tspan class="sep">{dashes}</tspan></tspan>'
+                f'<text x="{pad_x}" y="{y}" class="mono" xml:space="preserve"><tspan class="sep">- </tspan><tspan class="head">{esc(title)}</tspan><tspan class="sep"> {dashes}</tspan></text>'
             )
         elif kind == "blank":
-            svg.append(f'<tspan x="{pad_x}" y="{y:.1f}"><tspan class="dot">.</tspan></tspan>')
+            svg.append(
+                f'<text x="{pad_x}" y="{y}" class="mono" xml:space="preserve"><tspan class="dot">.</tspan></text>'
+            )
         elif kind == "kv":
             _, k, v = item
             dots = fmt_kv(k, v)
             svg.append(
-                f'<tspan x="{pad_x}" y="{y:.1f}"><tspan class="dot">. </tspan><tspan class="key">{esc(k)}:</tspan> <tspan class="dot">{dots}</tspan> <tspan class="val">{esc(v)}</tspan></tspan>'
+                f'<text x="{pad_x}" y="{y}" class="mono" xml:space="preserve"><tspan class="dot">. </tspan><tspan class="key">{esc(k)}:</tspan><tspan class="dot"> {dots} </tspan><tspan class="val">{esc(v)}</tspan></text>'
             )
         elif kind == "two":
             _, k1, v1, k2, v2 = item
             d1, d2 = fmt_two(k1, v1, k2, v2)
             svg.append(
-                f'<tspan x="{pad_x}" y="{y:.1f}"><tspan class="dot">. </tspan><tspan class="key">{esc(k1)}:</tspan> <tspan class="dot">{d1}</tspan> <tspan class="val">{esc(v1)}</tspan> <tspan class="sep">|</tspan> <tspan class="key">{esc(k2)}:</tspan> <tspan class="dot">{d2}</tspan> <tspan class="val">{esc(v2)}</tspan></tspan>'
+                f'<text x="{pad_x}" y="{y}" class="mono" xml:space="preserve"><tspan class="dot">. </tspan><tspan class="key">{esc(k1)}:</tspan><tspan class="dot"> {d1} </tspan><tspan class="val">{esc(v1)}</tspan><tspan class="sep"> | </tspan><tspan class="key">{esc(k2)}:</tspan><tspan class="dot"> {d2} </tspan><tspan class="val">{esc(v2)}</tspan></text>'
             )
         elif kind == "loc":
             _, total_loc, add_loc, del_loc = item
@@ -368,10 +376,9 @@ def build_svg(stats, mode="dark"):
             plain_lhs = ". Lines of Code: "
             dots = "." * max(2, line_w - len(plain_lhs) - len(plain_rhs))
             svg.append(
-                f'<tspan x="{pad_x}" y="{y:.1f}"><tspan class="dot">. </tspan><tspan class="key">Lines of Code:</tspan> <tspan class="dot">{dots}</tspan> <tspan class="val">{esc(total_loc)}</tspan> <tspan class="sep">(</tspan> <tspan class="add">{esc(add_loc)}</tspan><tspan class="sep">,</tspan> <tspan class="del">{esc(del_loc)}</tspan> <tspan class="sep">)</tspan></tspan>'
+                f'<text x="{pad_x}" y="{y}" class="mono" xml:space="preserve"><tspan class="dot">. </tspan><tspan class="key">Lines of Code:</tspan><tspan class="dot"> {dots} </tspan><tspan class="val">{esc(total_loc)}</tspan><tspan class="sep"> ( </tspan><tspan class="add">{esc(add_loc)}</tspan><tspan class="sep">, </tspan><tspan class="del">{esc(del_loc)}</tspan><tspan class="sep"> )</tspan></text>'
             )
 
-    svg.append("</text>")
     svg.append("</svg>")
     return "\n".join(svg) + "\n"
 
