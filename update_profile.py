@@ -248,29 +248,29 @@ def fetch_github_stats(login):
 def build_svg(stats, mode="dark"):
     if mode == "dark":
         bg = "#0c0c0d"
-        border = "#222226"
+        border = "#26262b"
         head = "#ffffff"
-        key = "#a6a6b0"
+        key = "#c4c4cc"
         val = "#ffffff"
-        dot_c = "#3a3a42"
-        sep = "#52525b"
+        dot_c = "#4e4e58"
+        sep = "#787884"
         add_c = "#ffffff"
-        del_c = "#71717a"
+        del_c = "#b8b8c4"
     else:
         bg = "#fafafa"
         border = "#e2e2e6"
         head = "#09090b"
-        key = "#52525b"
+        key = "#4a4a54"
         val = "#09090b"
-        dot_c = "#c8c8d0"
-        sep = "#9ca3af"
+        dot_c = "#bcbcc6"
+        sep = "#7a7a86"
         add_c = "#09090b"
-        del_c = "#71717a"
+        del_c = "#52525c"
 
-    w_svg = 668
-    h_svg = 544
-    pad_x = 48
-    line_w = 68
+    w_svg = 880
+    h_svg = 516
+    pad_x = 44
+    line_w = 88
 
     def esc(s):
         return s.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;")
@@ -278,7 +278,7 @@ def build_svg(stats, mode="dark"):
     def fmt_kv(k, v, total=line_w):
         return "." * max(2, total - len(f". {k}: ") - len(f" {v}"))
 
-    def fmt_two(k1, v1, k2, v2, left_w=33, total=line_w):
+    def fmt_two(k1, v1, k2, v2, left_w=43, total=line_w):
         d1 = max(2, left_w - len(f". {k1}: ") - len(f" {v1}"))
         rem = total - left_w - 3
         d2 = max(2, rem - len(f"{k2}: ") - len(f" {v2}"))
@@ -323,8 +323,8 @@ def build_svg(stats, mode="dark"):
         "    size-adjust: 109%;",
         "  }",
         "  text, tspan { white-space: pre; }",
-        "  .mono { font-family: 'Source Code Pro', 'SFMono-Regular', 'ConsolasFallback', Consolas, 'Liberation Mono', 'DejaVu Sans Mono', Menlo, monospace; font-size: 14px; font-weight: 400; font-variant-ligatures: none; font-feature-settings: 'liga' 0, 'calt' 0; }",
-        f"  .head {{ fill: {head}; }}",
+        "  .mono { font-family: 'Source Code Pro', 'SFMono-Regular', 'ConsolasFallback', Consolas, 'Liberation Mono', 'DejaVu Sans Mono', Menlo, monospace; font-size: 15px; font-weight: 400; font-variant-ligatures: none; font-feature-settings: 'liga' 0, 'calt' 0; }",
+        f"  .head {{ fill: {head}; font-weight: 700; }}",
         f"  .key {{ fill: {key}; }}",
         f"  .val {{ fill: {val}; }}",
         f"  .dot {{ fill: {dot_c}; }}",
@@ -332,15 +332,15 @@ def build_svg(stats, mode="dark"):
         f"  .add {{ fill: {add_c}; }}",
         f"  .del {{ fill: {del_c}; }}",
         "</style>",
-        f'<rect width="{w_svg}" height="{h_svg}" rx="15" fill="{bg}"/>',
-        f'<rect x="0.75" y="0.75" width="{w_svg - 1.5}" height="{h_svg - 1.5}" rx="14.5" fill="none" stroke="{border}" stroke-width="1.2"/>',
+        f'<rect width="{w_svg}" height="{h_svg}" rx="12" fill="{bg}"/>',
+        f'<rect x="0.75" y="0.75" width="{w_svg - 1.5}" height="{h_svg - 1.5}" rx="11.5" fill="none" stroke="{border}" stroke-width="1.2"/>',
     ]
 
-    idy = 20
-    iy0 = 46
+    idy = 19.6
+    iy0 = 38.0
 
     for idx, item in enumerate(info_items):
-        y = iy0 + idx * idy
+        y = round(iy0 + idx * idy, 1)
         kind = item[0]
         if kind == "header":
             title = item[1]

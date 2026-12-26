@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="668px" height="544px" viewBox="0 0 668 544">
+<svg xmlns="http://www.w3.org/2000/svg" width="880px" height="516px" viewBox="0 0 880 516">
 <style>
   @font-face {
     src: local('Consolas'), local('Consolas Bold');
@@ -9,39 +9,39 @@
     size-adjust: 109%;
   }
   text, tspan { white-space: pre; }
-  .mono { font-family: 'Source Code Pro', 'SFMono-Regular', 'ConsolasFallback', Consolas, 'Liberation Mono', 'DejaVu Sans Mono', Menlo, monospace; font-size: 14px; font-weight: 400; font-variant-ligatures: none; font-feature-settings: 'liga' 0, 'calt' 0; }
-  .head { fill: #ffffff; }
-  .key { fill: #a6a6b0; }
+  .mono { font-family: 'Source Code Pro', 'SFMono-Regular', 'ConsolasFallback', Consolas, 'Liberation Mono', 'DejaVu Sans Mono', Menlo, monospace; font-size: 15px; font-weight: 400; font-variant-ligatures: none; font-feature-settings: 'liga' 0, 'calt' 0; }
+  .head { fill: #ffffff; font-weight: 700; }
+  .key { fill: #c4c4cc; }
   .val { fill: #ffffff; }
-  .dot { fill: #3a3a42; }
-  .sep { fill: #52525b; }
+  .dot { fill: #4e4e58; }
+  .sep { fill: #787884; }
   .add { fill: #ffffff; }
-  .del { fill: #71717a; }
+  .del { fill: #b8b8c4; }
 </style>
-<rect width="668" height="544" rx="15" fill="#0c0c0d"/>
-<rect x="0.75" y="0.75" width="666.5" height="542.5" rx="14.5" fill="none" stroke="#222226" stroke-width="1.2"/>
-<text x="48" y="46" class="mono" xml:space="preserve"><tspan class="head">micheanl@github</tspan><tspan class="sep"> ----------------------------------------------------</tspan></text>
-<text x="48" y="66" class="mono" xml:space="preserve"><tspan class="dot">. </tspan><tspan class="key">Name:</tspan><tspan class="dot"> ................................................. </tspan><tspan class="val">Chen Zhang</tspan></text>
-<text x="48" y="86" class="mono" xml:space="preserve"><tspan class="dot">. </tspan><tspan class="key">Location:</tspan><tspan class="dot"> .................................................. </tspan><tspan class="val">China</tspan></text>
-<text x="48" y="106" class="mono" xml:space="preserve"><tspan class="dot">. </tspan><tspan class="key">Created:</tspan><tspan class="dot"> .............................................. </tspan><tspan class="val">2025-11-05</tspan></text>
-<text x="48" y="126" class="mono" xml:space="preserve"><tspan class="dot">. </tspan><tspan class="key">Uptime:</tspan><tspan class="dot"> ................................. </tspan><tspan class="val">1 year, 1 month, 22 days</tspan></text>
-<text x="48" y="146" class="mono" xml:space="preserve"><tspan class="dot">. </tspan><tspan class="key">Company:</tspan><tspan class="dot"> .................. </tspan><tspan class="val">Scania Manufacturing (China) Co., Ltd.</tspan></text>
-<text x="48" y="166" class="mono" xml:space="preserve"><tspan class="dot">.</tspan></text>
-<text x="48" y="186" class="mono" xml:space="preserve"><tspan class="dot">. </tspan><tspan class="key">Languages:</tspan><tspan class="dot"> .................................... </tspan><tspan class="val">Java, Kotlin, Rust</tspan></text>
-<text x="48" y="206" class="mono" xml:space="preserve"><tspan class="dot">. </tspan><tspan class="key">IDE:</tspan><tspan class="dot"> ............................... </tspan><tspan class="val">Zed, IntelliJ IDEA, RustRover</tspan></text>
-<text x="48" y="226" class="mono" xml:space="preserve"><tspan class="dot">.</tspan></text>
-<text x="48" y="246" class="mono" xml:space="preserve"><tspan class="dot">. </tspan><tspan class="key">Hobbies.Software:</tspan><tspan class="dot"> ...................... </tspan><tspan class="val">Vulkan, OpenGL, glTF, JVM</tspan></text>
-<text x="48" y="266" class="mono" xml:space="preserve"><tspan class="dot">. </tspan><tspan class="key">Hobbies.Hardware:</tspan><tspan class="dot"> .............. </tspan><tspan class="val">Grand Piano, Mechanical Keyboards</tspan></text>
-<text x="48" y="286" class="mono" xml:space="preserve"><tspan class="dot">.</tspan></text>
-<text x="48" y="306" class="mono" xml:space="preserve"><tspan class="sep">- </tspan><tspan class="head">Contact</tspan><tspan class="sep"> ----------------------------------------------------------</tspan></text>
-<text x="48" y="326" class="mono" xml:space="preserve"><tspan class="dot">. </tspan><tspan class="key">Email:</tspan><tspan class="dot"> .................................... </tspan><tspan class="val">micheanlcode@gmail.com</tspan></text>
-<text x="48" y="346" class="mono" xml:space="preserve"><tspan class="dot">. </tspan><tspan class="key">Website:</tspan><tspan class="dot"> ............................. </tspan><tspan class="val">https://github.com/Micheanl</tspan></text>
-<text x="48" y="366" class="mono" xml:space="preserve"><tspan class="dot">. </tspan><tspan class="key">Org:</tspan><tspan class="dot"> ............................... </tspan><tspan class="val">https://github.com/RenderMesh</tspan></text>
-<text x="48" y="386" class="mono" xml:space="preserve"><tspan class="dot">.</tspan></text>
-<text x="48" y="406" class="mono" xml:space="preserve"><tspan class="sep">- </tspan><tspan class="head">GitHub Stats</tspan><tspan class="sep"> -----------------------------------------------------</tspan></text>
-<text x="48" y="426" class="mono" xml:space="preserve"><tspan class="dot">. </tspan><tspan class="key">Repos:</tspan><tspan class="dot"> ...................... </tspan><tspan class="val">2</tspan><tspan class="sep"> | </tspan><tspan class="key">Stars:</tspan><tspan class="dot"> ....................... </tspan><tspan class="val">0</tspan></text>
-<text x="48" y="446" class="mono" xml:space="preserve"><tspan class="dot">. </tspan><tspan class="key">Following:</tspan><tspan class="dot"> .................. </tspan><tspan class="val">7</tspan><tspan class="sep"> | </tspan><tspan class="key">Followers:</tspan><tspan class="dot"> ................... </tspan><tspan class="val">6</tspan></text>
-<text x="48" y="466" class="mono" xml:space="preserve"><tspan class="dot">. </tspan><tspan class="key">Commits:</tspan><tspan class="dot"> .................... </tspan><tspan class="val">2</tspan><tspan class="sep"> | </tspan><tspan class="key">Forks:</tspan><tspan class="dot"> ....................... </tspan><tspan class="val">0</tspan></text>
-<text x="48" y="486" class="mono" xml:space="preserve"><tspan class="dot">. </tspan><tspan class="key">Issues:</tspan><tspan class="dot"> ..................... </tspan><tspan class="val">2</tspan><tspan class="sep"> | </tspan><tspan class="key">Pull Requests:</tspan><tspan class="dot"> ............... </tspan><tspan class="val">0</tspan></text>
-<text x="48" y="506" class="mono" xml:space="preserve"><tspan class="dot">. </tspan><tspan class="key">Lines of Code:</tspan><tspan class="dot"> ................................ </tspan><tspan class="val">391</tspan><tspan class="sep"> ( </tspan><tspan class="add">391++</tspan><tspan class="sep">, </tspan><tspan class="del">0--</tspan><tspan class="sep"> )</tspan></text>
+<rect width="880" height="516" rx="12" fill="#0c0c0d"/>
+<rect x="0.75" y="0.75" width="878.5" height="514.5" rx="11.5" fill="none" stroke="#26262b" stroke-width="1.2"/>
+<text x="44" y="38.0" class="mono" xml:space="preserve"><tspan class="head">micheanl@github</tspan><tspan class="sep"> ------------------------------------------------------------------------</tspan></text>
+<text x="44" y="57.6" class="mono" xml:space="preserve"><tspan class="dot">. </tspan><tspan class="key">Name:</tspan><tspan class="dot"> ..................................................................... </tspan><tspan class="val">Chen Zhang</tspan></text>
+<text x="44" y="77.2" class="mono" xml:space="preserve"><tspan class="dot">. </tspan><tspan class="key">Location:</tspan><tspan class="dot"> ...................................................................... </tspan><tspan class="val">China</tspan></text>
+<text x="44" y="96.8" class="mono" xml:space="preserve"><tspan class="dot">. </tspan><tspan class="key">Created:</tspan><tspan class="dot"> .................................................................. </tspan><tspan class="val">2025-11-05</tspan></text>
+<text x="44" y="116.4" class="mono" xml:space="preserve"><tspan class="dot">. </tspan><tspan class="key">Uptime:</tspan><tspan class="dot"> ..................................................... </tspan><tspan class="val">1 year, 1 month, 22 days</tspan></text>
+<text x="44" y="136.0" class="mono" xml:space="preserve"><tspan class="dot">. </tspan><tspan class="key">Company:</tspan><tspan class="dot"> ...................................... </tspan><tspan class="val">Scania Manufacturing (China) Co., Ltd.</tspan></text>
+<text x="44" y="155.6" class="mono" xml:space="preserve"><tspan class="dot">.</tspan></text>
+<text x="44" y="175.2" class="mono" xml:space="preserve"><tspan class="dot">. </tspan><tspan class="key">Languages:</tspan><tspan class="dot"> ........................................................ </tspan><tspan class="val">Java, Kotlin, Rust</tspan></text>
+<text x="44" y="194.8" class="mono" xml:space="preserve"><tspan class="dot">. </tspan><tspan class="key">IDE:</tspan><tspan class="dot"> ................................................... </tspan><tspan class="val">Zed, IntelliJ IDEA, RustRover</tspan></text>
+<text x="44" y="214.4" class="mono" xml:space="preserve"><tspan class="dot">.</tspan></text>
+<text x="44" y="234.0" class="mono" xml:space="preserve"><tspan class="dot">. </tspan><tspan class="key">Hobbies.Software:</tspan><tspan class="dot"> .......................................... </tspan><tspan class="val">Vulkan, OpenGL, glTF, JVM</tspan></text>
+<text x="44" y="253.6" class="mono" xml:space="preserve"><tspan class="dot">. </tspan><tspan class="key">Hobbies.Hardware:</tspan><tspan class="dot"> .................................. </tspan><tspan class="val">Grand Piano, Mechanical Keyboards</tspan></text>
+<text x="44" y="273.2" class="mono" xml:space="preserve"><tspan class="dot">.</tspan></text>
+<text x="44" y="292.8" class="mono" xml:space="preserve"><tspan class="sep">- </tspan><tspan class="head">Contact</tspan><tspan class="sep"> ------------------------------------------------------------------------------</tspan></text>
+<text x="44" y="312.4" class="mono" xml:space="preserve"><tspan class="dot">. </tspan><tspan class="key">Email:</tspan><tspan class="dot"> ........................................................ </tspan><tspan class="val">micheanlcode@gmail.com</tspan></text>
+<text x="44" y="332.0" class="mono" xml:space="preserve"><tspan class="dot">. </tspan><tspan class="key">Website:</tspan><tspan class="dot"> ................................................. </tspan><tspan class="val">https://github.com/Micheanl</tspan></text>
+<text x="44" y="351.6" class="mono" xml:space="preserve"><tspan class="dot">. </tspan><tspan class="key">Org:</tspan><tspan class="dot"> ................................................... </tspan><tspan class="val">https://github.com/RenderMesh</tspan></text>
+<text x="44" y="371.2" class="mono" xml:space="preserve"><tspan class="dot">.</tspan></text>
+<text x="44" y="390.8" class="mono" xml:space="preserve"><tspan class="sep">- </tspan><tspan class="head">GitHub Stats</tspan><tspan class="sep"> -------------------------------------------------------------------------</tspan></text>
+<text x="44" y="410.4" class="mono" xml:space="preserve"><tspan class="dot">. </tspan><tspan class="key">Repos:</tspan><tspan class="dot"> ................................ </tspan><tspan class="val">2</tspan><tspan class="sep"> | </tspan><tspan class="key">Stars:</tspan><tspan class="dot"> ................................. </tspan><tspan class="val">0</tspan></text>
+<text x="44" y="430.0" class="mono" xml:space="preserve"><tspan class="dot">. </tspan><tspan class="key">Following:</tspan><tspan class="dot"> ............................ </tspan><tspan class="val">7</tspan><tspan class="sep"> | </tspan><tspan class="key">Followers:</tspan><tspan class="dot"> ............................. </tspan><tspan class="val">6</tspan></text>
+<text x="44" y="449.6" class="mono" xml:space="preserve"><tspan class="dot">. </tspan><tspan class="key">Commits:</tspan><tspan class="dot"> .............................. </tspan><tspan class="val">3</tspan><tspan class="sep"> | </tspan><tspan class="key">Forks:</tspan><tspan class="dot"> ................................. </tspan><tspan class="val">0</tspan></text>
+<text x="44" y="469.2" class="mono" xml:space="preserve"><tspan class="dot">. </tspan><tspan class="key">Issues:</tspan><tspan class="dot"> ............................... </tspan><tspan class="val">2</tspan><tspan class="sep"> | </tspan><tspan class="key">Pull Requests:</tspan><tspan class="dot"> ......................... </tspan><tspan class="val">0</tspan></text>
+<text x="44" y="488.8" class="mono" xml:space="preserve"><tspan class="dot">. </tspan><tspan class="key">Lines of Code:</tspan><tspan class="dot"> .................................................... </tspan><tspan class="val">391</tspan><tspan class="sep"> ( </tspan><tspan class="add">391++</tspan><tspan class="sep">, </tspan><tspan class="del">0--</tspan><tspan class="sep"> )</tspan></text>
 </svg>
